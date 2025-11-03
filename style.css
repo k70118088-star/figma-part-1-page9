@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+section {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: auto;
+}
+
+.card {
+    width: 370px;
+    height: 335px;
+    border-radius: 10px;
+    border: none;
+    margin-right: 100px;
+}
+
+.card2 {
+    padding-left: 50px;
+}
+
+.map {
+    width: 370px;
+    height: 80px;
+    top: 558px;
+    border-radius: 10px;
+    border: none;
+}
+
+.text {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 52px;
+    letter-spacing: -0.4px;
+    color: rgb(30, 14, 98, 1);
+}
+
+.about {
+    width: 362;
+    height: 32;
+    top: 453px;
+    left: 216px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: rgba(30, 14, 98, 1);
+}
+
+.context {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: rgba(21, 20, 57, 0.4);
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.icon {
+    font-family: DM Sans;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: rgba(30, 14, 98, 1);
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+form {
+    background-color: rgba(235, 234, 237, 1);
+    border-radius: 10px;
+    width: 500px;
+    height: 550px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.btn {
+    width: 90px;
+    height: 50px;
+    border-radius: 100px;
+    top: 12px;
+    left: 23px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    background-color: rgba(37, 218, 197, 1);
+    color: rgba(255, 255, 255, 1);
+    border: none;
+}
+
+label {
+    width: 62px;
+    height: 26px;
+    top: 286px;
+    left: 766px;
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(30, 14, 98, 1);
+    margin-left: 50px;
+    padding-top: 25px;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.email,
+.name {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: rgba(21, 20, 57, 0.4);
+    border-radius: 100px;
+    border: 2px rgba(235, 234, 237, 1);
+    padding-top: 12px;
+    padding-left: 24px;
+    padding-bottom: 12px;
+    margin-left: 50px;
+    padding-right: 100px;
+}
+
+.massage {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: rgba(21, 20, 57, 0.4);
+    border-radius: 10px;
+    border: 2px rgba(235, 234, 237, 1);
+    padding-top: 12px;
+    padding-left: 24px;
+    padding-bottom: 12px;
+    width: 370px;
+    height: 170px;
+    margin-left: 50px;
+}
